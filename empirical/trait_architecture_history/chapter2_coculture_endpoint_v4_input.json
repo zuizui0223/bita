@@ -1,0 +1,135 @@
+{
+  "schema": "chapter2_coculture_endpoint_v4",
+  "analysis_date": "2026-12-09",
+  "parent_head": "1b8ceed7c2da9344504860b344245a391439f650",
+  "endpoint": "at least two detectable distinct colony morphotypes within focal species in an evolved founding population at the source study endpoint; not origination rate, fixation, molecular module split or lifetime persistence",
+  "exposure": "evolution with another species versus evolution alone; different partner roles, durations, resources and detection protocols",
+  "selection": "post-source exploratory targeted search, non-exhaustive and not a random sample of studies; no pre-registration",
+  "programmes": [
+    {
+      "programme": "ALTAMEEMI2024",
+      "doi": "10.1128/msystems.01053-24",
+      "url": "https://journals.asm.org/doi/10.1128/msystems.01053-24",
+      "source_location": "Results, Phenotypic diversification persisted only in co-culture, Fig 1,2; pinned prior source receipt",
+      "receipt": "altameemi2024_source_grade_evolution_and_nfds_readout.json",
+      "focal": "Pseudomonas putida",
+      "partner": "Acinetobacter johnsonii",
+      "partner_context": "unidirectional resource supply; benzoate regime not resource-matched to monoculture",
+      "endpoint_time": "200 generations",
+      "co": {
+        "events": 4,
+        "n": 4
+      },
+      "mono": {
+        "events": 0,
+        "n": 4
+      },
+      "possible_founder_pairing": true,
+      "paired_discordant": {
+        "positive": 4,
+        "negative": 0
+      },
+      "known_origin_limit": "large morph arose in both regimes in focal longitudinal history, fixation in monoculture; only one longitudinal history, not all four"
+    },
+    {
+      "programme": "HOWELLS2025",
+      "doi": "10.1111/1462-2920.70061",
+      "url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/full/10.1111/1462-2920.70061",
+      "pmcid": "PMC11847636",
+      "source_grade": "primary published article HTML (Methods 2.1–2.2, Results 3.1, Discussion 4.1); no original supplement bytes",
+      "source_location": "Methods 2.2 five independently founded microcosms for each of three treatments; Results 3.1 SCV in all five E. coli monocultures and no co-culture SCV; Fig 1 caption and Discussion 4.1 eight transfers",
+      "focal": "Escherichia coli",
+      "partner": "Pseudomonas fluorescens",
+      "partner_context": "static microcosms; another species occupies ecological niches; specific causal mechanism not isolated",
+      "endpoint_time": "8 weekly transfers",
+      "co": {
+        "events": 0,
+        "n": 5
+      },
+      "mono": {
+        "events": 5,
+        "n": 5
+      },
+      "possible_founder_pairing": false,
+      "known_origin_limit": "small-colony type not detected in co-culture; detection does not exclude transient or rare origination",
+      "supplement_doi": "10.6084/m9.figshare.28340420",
+      "supplement_file_retrieved": false,
+      "other_focal_species": {
+        "name": "P. fluorescens",
+        "same_co_culture_microcosms": true,
+        "qualitative": "WS and SM variants reported in both regimes; endpoint denominators and rare-type detection require Data S1 audit; five originally founded mono populations, one source frequency test reports n=4; avoid coding 5/5 or 4/4 until reconciliation",
+        "included_as_independent_programme": false
+      }
+    }
+  ],
+  "additional_context_sources": [
+    {
+      "doi": "10.1126/sciadv.1600124",
+      "study": "Jousset et al. 2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928988/",
+      "endpoint": "fraction of novel colony phenotypes after 48 h across varying community functional diversity; not binary within-line coexistence",
+      "result": "higher community functional diversity increased novel morphotype fraction; derived phenotypes had more even resource use and lower overall growth, i.e. generalized rather than specialized resource use",
+      "decision": "separate diversification versus direction of specialization; no binary events inferred from colony fraction"
+    },
+    {
+      "doi": "10.1111/jeb.13722",
+      "study": "van Houte et al. 2021",
+      "url": "https://academic.oup.com/jeb/article/34/2/246/7326618",
+      "archive_doi": "10.5281/zenodo.4155300",
+      "endpoint": "resource-use inconsistency across randomly isolated genotypes after 48 days",
+      "n_structured": 6,
+      "n_mixed": 6,
+      "F_1_10": 10.026,
+      "direction": "positive",
+      "p_reported": 0.01,
+      "total_phenotypic_variation_F_1_10": 2.34,
+      "total_phenotypic_variation_p": 0.16,
+      "limits": "compost vs compost-water differs in water, mass and temperature; clone observations nested; no strict payoff or binary events; paper reports specialization contrast but total phenotypic variance not significantly different",
+      "raw_archive_retrieved": false
+    },
+    {
+      "doi": "10.1111/j.1558-5646.2011.01559.x",
+      "study": "Zhang et al. 2012",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2011.01559.x",
+      "endpoint": "diversification extent and time",
+      "result": "competitor had no detected effect on final extent in heterogeneous or homogeneous treatments; early diversification accelerated in homogeneous conditions",
+      "decision": "retain null extent and early-rate distinction; no inferred equivalence, no binary events"
+    },
+    {
+      "study": "Bailey et al. 2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730596/",
+      "endpoint": "fitted morphotype richness versus competitor fitness and capacity to diversify",
+      "result": "weak competitors can increase diversity; strong competitors reduce it; competitor fitness by diversification-capacity interaction F(1,6)=7.63, p=.0327; different density-dependent effects; carbon niche overlap measure not predictive p=.9779",
+      "decision": "prior art explicitly demonstrates conditional sign changes; no binary events derived; competitor strains not independent papers"
+    },
+    {
+      "study": "Rainey and Travisano 1998",
+      "doi": "10.1038/27900",
+      "url": "https://www.nature.com/articles/27900",
+      "result": "structured environments permit morphological radiation; shaking reduces opportunity",
+      "decision": "primary abstract verified; no exact final founder event counts extracted; destructive day cohorts not longitudinal independent history"
+    },
+    {
+      "study": "Interspecific Niche Competition Increases Morphological Diversity in Multi-Species Microbial Communities (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8362326/",
+      "result": "niche-specific competitors can prevent focal morphotype dominance",
+      "decision": "retrieve endpoint richness or exact population-level counts; not treated as independent binary contrast yet"
+    }
+  ],
+  "search_log": [
+    "Jousset 2016 community functional diversity stimulates diversification",
+    "Rainey Travisano adaptive radiation replicate populations static shaken",
+    "experimental evolution microbial diversification spatial structure morphotype richness data",
+    "experimental evolution co-culture monoculture diversification morphotypes replicate populations",
+    "microbial adaptive radiation competitor presence absence diversification",
+    "Howells 2025 source Methods and Results; Figshare supplement metadata"
+  ],
+  "limitations": [
+    "two purpose-selected programmes only; endpoints and detectability differ, both selected after outcomes available",
+    "do not promote presence of a partner to a measured moderator of ecological facilitation versus competition",
+    "Al-Tameemi possible paired founder histories invalidate unpaired null if confirmed; exact separate paired p retained",
+    "do not estimate population-of-studies mean or claim no effect from cancellation",
+    "no estimate of ancestral trade-off or architecture transition causal chain",
+    "no pooled payoff, no forward emergence meta-analysis"
+  ]
+}
