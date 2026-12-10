@@ -1,0 +1,219 @@
+{
+  "run_id": 48493609187,
+  "job_id": 148970316750,
+  "head": "e87549cc68fb33c544b987b197a3194f85c847d6",
+  "conclusion": "failure",
+  "log_result": {
+    "scope": "public source access and schema only; no fitted model, effect estimate, or independent programme admitted",
+    "datasets": [
+      {
+        "target": {
+          "id": "BAILEY2013",
+          "doi": "10.5061/dryad.bb2p8",
+          "article": "10.1098/rspb.2013.1253",
+          "title_anchor": "competition both drives and impedes diversification",
+          "expected_file": "fitness,density&diversity.xls"
+        },
+        "requests": [
+          {
+            "kind": "dataset_metadata",
+            "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.bb2p8",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3648
+          },
+          {
+            "kind": "version_metadata",
+            "url": "https://datadryad.org/api/v2/versions/8926",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3585
+          },
+          {
+            "kind": "file_metadata",
+            "url": "https://datadryad.org/api/v2/versions/8926/files",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 935
+          },
+          {
+            "kind": "documented_api_file_download",
+            "url": "https://datadryad.org/api/v2/files/39361/download",
+            "status": 401,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org"
+          },
+          {
+            "kind": "public_file_download",
+            "url": "https://datadryad.org/stash/downloads/file_stream/39361",
+            "status": 403,
+            "content_type": "text/html",
+            "final_host": "datadryad.org"
+          }
+        ],
+        "files": [
+          {
+            "name": "fitness,density&diversity.xls",
+            "id": 39361,
+            "metadata": {
+              "size": 146432,
+              "sizeInBytes": null,
+              "digest": "b8329f1cde9d69ab34db595391ef3f07",
+              "digestType": "md5",
+              "checksum": null,
+              "checksumType": null,
+              "path": "fitness,density&diversity.xls"
+            },
+            "status": "not_retrieved_or_not_verified"
+          }
+        ],
+        "dataset_title": "Data from: Competition both drives and impedes diversification in a model adaptive radiation",
+        "identifier": "doi:10.5061/dryad.bb2p8",
+        "version_number": 1,
+        "status": "no_verified_original_file"
+      },
+      {
+        "target": {
+          "id": "ZHANG2012",
+          "doi": "10.5061/dryad.577t4d00",
+          "article": "10.1111/j.1558-5646.2011.01559.x",
+          "title_anchor": "the effect of a competitor on a model adaptive radiation",
+          "expected_file": "Zhang_et_al_Evol_data.xls"
+        },
+        "requests": [
+          {
+            "kind": "dataset_metadata",
+            "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.577t4d00",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3672
+          },
+          {
+            "kind": "version_metadata",
+            "url": "https://datadryad.org/api/v2/versions/19811",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3552
+          },
+          {
+            "kind": "file_metadata",
+            "url": "https://datadryad.org/api/v2/versions/19811/files",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 936
+          },
+          {
+            "kind": "documented_api_file_download",
+            "url": "https://datadryad.org/api/v2/files/66452/download",
+            "status": 401,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org"
+          },
+          {
+            "kind": "public_file_download",
+            "url": "https://datadryad.org/stash/downloads/file_stream/66452",
+            "status": 403,
+            "content_type": "text/html",
+            "final_host": "datadryad.org"
+          }
+        ],
+        "files": [
+          {
+            "name": "Zhang_et_al_Evol_data.xls",
+            "id": 66452,
+            "metadata": {
+              "size": 43008,
+              "sizeInBytes": null,
+              "digest": "2de0945e9b1650252f44508a0c00dbb4",
+              "digestType": "md5",
+              "checksum": null,
+              "checksumType": null,
+              "path": "Zhang_et_al_Evol_data.xls"
+            },
+            "status": "not_retrieved_or_not_verified"
+          }
+        ],
+        "dataset_title": "Data from: The effect of a competitor on a model adaptive radiation",
+        "identifier": "doi:10.5061/dryad.577t4d00",
+        "version_number": 1,
+        "status": "no_verified_original_file"
+      },
+      {
+        "target": {
+          "id": "TAN2016",
+          "doi": "10.5061/dryad.7nf43",
+          "article": "10.1098/rspb.2016.0241",
+          "title_anchor": "phylogenetic context determines the role of competition in adaptive radiation",
+          "expected_file": null
+        },
+        "requests": [
+          {
+            "kind": "dataset_metadata",
+            "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.7nf43",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3908
+          },
+          {
+            "kind": "version_metadata",
+            "url": "https://datadryad.org/api/v2/versions/18126",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 3848
+          },
+          {
+            "kind": "file_metadata",
+            "url": "https://datadryad.org/api/v2/versions/18126/files",
+            "status": 200,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org",
+            "bytes": 857
+          },
+          {
+            "kind": "documented_api_file_download",
+            "url": "https://datadryad.org/api/v2/files/60131/download",
+            "status": 401,
+            "content_type": "application/json; charset=utf-8",
+            "final_host": "datadryad.org"
+          },
+          {
+            "kind": "public_file_download",
+            "url": "https://datadryad.org/stash/downloads/file_stream/60131",
+            "status": 403,
+            "content_type": "text/html",
+            "final_host": "datadryad.org"
+          }
+        ],
+        "files": [
+          {
+            "name": "SBW25 density and richness.xlsx",
+            "id": 60131,
+            "metadata": {
+              "size": 9509,
+              "sizeInBytes": null,
+              "digest": "b17c321e6ceed8033143c5aa4c310dc7",
+              "digestType": "md5",
+              "checksum": null,
+              "checksumType": null,
+              "path": "SBW25 density and richness.xlsx"
+            },
+            "status": "not_retrieved_or_not_verified"
+          }
+        ],
+        "dataset_title": "Data from: Phylogenetic context determines the role of competition in adaptive radiation",
+        "identifier": "doi:10.5061/dryad.7nf43",
+        "version_number": 1,
+        "status": "no_verified_original_file"
+      }
+    ],
+    "verified_datasets": 0
+  }
+}
