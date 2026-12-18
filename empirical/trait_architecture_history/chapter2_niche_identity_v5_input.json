@@ -1,0 +1,143 @@
+{
+  "schema": "chapter2_niche_identity_v5",
+  "analysis_date": "2026-12-09",
+  "parent_head": "2f8ae12cff834e3026065de8e35fa9fb30eb791b",
+  "source_grade": "primary article HTML Methods/Results and reported ANOVA, not raw-replicate reanalysis",
+  "sources": {
+    "chu": {
+      "doi": "10.3389/fmicb.2021.699190",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.699190/full",
+      "source_location": "Experimental evolution, Statistical analysis, Results, Table 1, Table 2",
+      "focal": "P. fluorescens SBW25",
+      "competitors": [
+        "Achromobacter",
+        "Ochrobactrum",
+        "Stenotrophomonas",
+        "Variovorax"
+      ],
+      "design": "full 2^4 presence factorial; six independent microcosms per combination; three weekly transfers; 100 colonies sampled within each endpoint population",
+      "n": 96,
+      "combination_n": 16,
+      "replicates_per_combination": 6,
+      "endpoint": "Simpson morphotype diversity of focal populations",
+      "unadjusted_richness": {
+        "F": 10.204,
+        "df1": 1,
+        "df2": 94
+      },
+      "any_competitor_presence": {
+        "F": 3.606,
+        "df1": 1,
+        "df2": 94
+      },
+      "sequential_O_then_richness": {
+        "F_O": 31.898,
+        "F_richness_after_O": 0.62,
+        "df2": 93
+      },
+      "O_by_A_interaction": {
+        "F": 9.537,
+        "df2": 92
+      },
+      "WS_fraction_richness": {
+        "F": 8.061,
+        "df2": 94
+      },
+      "WS_fraction_O_then_richness": {
+        "F_O": 18.257,
+        "F_richness_after_O": 0.942,
+        "df2": 93
+      },
+      "initial_competitor_density": {
+        "F": 10.169,
+        "df2": 88,
+        "direction": "positive"
+      },
+      "mean_WS_fraction": 0.847,
+      "SD_WS_fraction": 0.128,
+      "archive_doi": "10.6084/m9.figshare.14471229",
+      "figure_caption_discrepancy": "Fig 3A caption repeats F=369.820 from Fig 2; use Results F=10.204, consistent with adjusted R2=.088. Do not use erroneous F.",
+      "limits": "reconstruct ordinary OLS nested-model R2 only if same 96 units and reported sequential Type I SS use same full-model residual MSE (df 93). Rounded F, not raw data. Richness includes O and thus predictors share information; conditional effect is descriptive separation, not causal mediation or universal moderator."
+    },
+    "howells": {
+      "doi": "10.1111/1462-2920.70061",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11847636/",
+      "source_location": "Methods 2.2 (contamination exclusion) and Results 3.1, Fig 1 caption",
+      "ecoli": {
+        "co": {
+          "events": 0,
+          "n": 5
+        },
+        "mono": {
+          "events": 5,
+          "n": 5
+        }
+      },
+      "pfluorescens": {
+        "co": {
+          "events": 5,
+          "n": 5
+        },
+        "mono": {
+          "events": 4,
+          "n": 4
+        },
+        "mono_excluded": "P2, contamination",
+        "evidence": "Fig 1 caption specifies both WS and SM in every replicate; Methods explicitly excludes P2; Results report n=4 in P. fluorescens monoculture",
+        "endpoint": "two morphology types detectable, not guaranteed functional complementarity",
+        "same_coculture_microcosms": true
+      },
+      "archive_doi": "10.6084/m9.figshare.28340420"
+    },
+    "altameemi": {
+      "doi": "10.1128/msystems.01053-24",
+      "source_receipt": "altameemi2024_source_grade_evolution_and_nfds_readout.json",
+      "co": {
+        "events": 4,
+        "n": 4
+      },
+      "mono": {
+        "events": 0,
+        "n": 4
+      },
+      "matched_sensitivity": "4 discordant founder pairs; positive in coculture only"
+    },
+    "bailey": {
+      "doi": "10.1098/rspb.2013.1253",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730596/",
+      "source_location": "Results 3b, 3d",
+      "archive_doi": "10.5061/dryad.bb2p8",
+      "erratum_doi": "10.1098/rspb.2016.0763",
+      "erratum": "Fig 2A missing dashed line, Fig 4B DIV- vs no-competitor line styles mislabeled; original numerical results not declared changed",
+      "fitness": {
+        "F": 31.08,
+        "df2": 6,
+        "slope_div_plus": -6.15,
+        "slope_div_minus": -1.41
+      },
+      "fitness_by_diversification": {
+        "F": 7.63,
+        "df2": 6
+      },
+      "competitor_diversity_by_type": {
+        "F": 1.2488,
+        "df2": 6
+      },
+      "niche_overlap_p": 0.9779,
+      "limits": "10 competitor strain treatments, four blocks, destructive sampling, fitted trajectory asymptotes; slopes not equivalent to Chu endpoint Simpson response; no pooling; static carbon niche overlap not predictive despite interaction of fitness and diversification ability"
+    }
+  },
+  "access": {
+    "local_dns_failed": [
+      "api.figshare.com",
+      "datadryad.org",
+      "raw.githubusercontent.com"
+    ],
+    "web_api_unavailable": [
+      14471229,
+      28340420
+    ],
+    "raw_newly_retrieved": false
+  },
+  "scope": "post-source exploratory analysis; no new study-population mean, no formal meta regression; no historical functional-module origin claim"
+}
