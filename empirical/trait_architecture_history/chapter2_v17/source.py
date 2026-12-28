@@ -7,12 +7,6 @@ if not r.content.startswith(b'%PDF'):
     print([(x['id'],x['title'][:35]) for x in a])
     b=next(x for x in a if 'file 3' in x['title'].lower())
     r=requests.get(requests.get(b['url']).json()['files'][0]['download_url'])
-print(hashlib.sha256(r.content).hexdigest())
+assert hashlib.sha256(r.content).hexdigest()=='09a2dd4f830fb457dde5decbf41ae1eef3560b22a5b61f06e637887e43767c2d'
 doc=fitz.open(stream=r.content,filetype='pdf')
-for p in doc:
-    d=p.get_drawings()
-    print(p.rect,len(d),p.get_images()[:2],p.get_text()[:450],collections.Counter(str(x['color']) for x in d).most_common(6))
-    print([(str(x['rect']),len(x['items'])) for x in d if len(x['items'])>40][:5])
-    pix=p.get_pixmap(matrix=fitz.Matrix(1.6,1.6))
-    s=base64.b64encode(pix.tobytes('png')).decode()
-    for i in range(0,len(s),7000):print('PAGE',p.number,s[i:i+7000])
+doc[0].get_pixmap(matrix=fitz.Matrix(1.6,1.6)).save('page.png')
