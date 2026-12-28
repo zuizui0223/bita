@@ -6,7 +6,7 @@ if not r.content.startswith(b'%PDF'):
     a=requests.get('https://api.figshare.com/v2/articles?resource_doi=10.1186/s12862-016-0733-x').json()
     print([(x['id'],x['title'][:35]) for x in a])
     b=next(x for x in a if 'file 3' in x['title'].lower())
-    r=requests.get(requests.get(b['url']).json()['files'][0]['downloadUrl'])
+    r=requests.get(requests.get(b['url']).json()['files'][0]['download_url'])
 print(hashlib.sha256(r.content).hexdigest())
 doc=fitz.open(stream=r.content,filetype='pdf')
 for p in doc:
