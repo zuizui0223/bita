@@ -1,0 +1,72 @@
+{
+  "schema": "chapter2_niche_identity_v5_result",
+  "chu": {
+    "n": 96,
+    "R2_richness_only": 0.09792330428774328,
+    "R2_O_only": 0.25413088162653963,
+    "R2_joint": 0.25907041221179433,
+    "unique_richness_delta_R2": 0.004939530585254703,
+    "unique_O_delta_R2": 0.16114710792405107,
+    "shared_R2": 0.09298377370248856,
+    "reverse_order_O_F_1_93": 20.226862692411043,
+    "reverse_order_O_p": 0.00001983241982639655,
+    "richness_after_O_partial_R2": 0.006622516556291391,
+    "O_by_A_partial_R2": 0.09392635197021776,
+    "any_competitor_presence_partial_R2": 0.036944450136262116,
+    "WS_fraction_richness_partial_R2": 0.07898217732532505,
+    "WS_fraction_richness_after_O_partial_R2": 0.010027463754231334,
+    "source_rounding": true
+  },
+  "paired_sensitivity": {
+    "unpaired": {
+      "model": "independent binomial arms in both programmes",
+      "weights": [
+        25,
+        1600,
+        3600,
+        400,
+        1
+      ],
+      "sum": 5626,
+      "probability_ordered_exact_p": 0.00017774617845716317,
+      "doubled_upper_tail_p": 0.00035549235691432633,
+      "lower_central95_ratio_of_conditional_odds_ratios": 16.135079292505004,
+      "upper": "unbounded"
+    },
+    "matched": {
+      "model": "matched conditional logistic odds for four discordant pairs, independent binomial arms for Howells",
+      "weights": [
+        25,
+        400,
+        600,
+        100,
+        1
+      ],
+      "sum": 1126,
+      "probability_ordered_exact_p": 0.0008880994671403197,
+      "doubled_upper_tail_p": 0.0017761989342806395,
+      "lower_central95_ratio_of_conditional_odds_ratios": 5.626185215111201,
+      "upper": "unbounded"
+    },
+    "assumption": "common conditional OR across matched strata and unmatched populations under independent founder blocks; exact conditional reference given total successes. Different sampling schemes, ascertainment, treatments and post-outcome selection preclude universal heterogeneity inference."
+  },
+  "howells": {
+    "ecoli_RD": -1,
+    "pfluorescens_RD": 0,
+    "co_culture_shared_populations": 5,
+    "within_same_coculture_paired_species_outcome_exact_two_sided_sign_p": 0.0625,
+    "programme_count": 1,
+    "not_independent_third_study": true,
+    "endpoint_presence_not_equivalence": true
+  },
+  "bailey": {
+    "fitness_partial_R2": 0.8381877022653722,
+    "fitness_by_diversification_partial_R2": 0.5597945707997065,
+    "competitor_diversity_by_type_partial_R2": 0.17227679064120957,
+    "slope_difference_div_plus_minus_div_minus": -4.74,
+    "not_pooled": true
+  },
+  "cross_study_pool_performed": false,
+  "meta_regression_performed": false,
+  "raw_newly_retrieved": false
+}

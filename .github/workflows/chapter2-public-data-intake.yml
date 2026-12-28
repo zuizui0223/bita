@@ -1,0 +1,27 @@
+name: Chapter 2 public data source intake
+on:
+  pull_request:
+    paths:
+      - 'scripts/chapter2_figshare_source_intake.py'
+      - 'scripts/chapter2_niche_identity_v5.py'
+      - '.github/workflows/chapter2-public-data-intake.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify summary calculations
+        run: python scripts/chapter2_niche_identity_v5.py
+      - name: Retrieve public source metadata and verify file bytes
+        run: python scripts/chapter2_figshare_source_intake.py
+      - name: Preserve derived receipts only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chapter2-source-intake-receipt
+          path: chapter2_source_intake_receipt.json
+          if-no-files-found: warn

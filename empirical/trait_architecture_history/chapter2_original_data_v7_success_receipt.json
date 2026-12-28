@@ -1,0 +1,893 @@
+{
+  "run_id": 48484077732,
+  "job_id": 148938509594,
+  "artifact_id": 16372185606,
+  "artifact_digest": "sha256:cbf4ca74216e906c8da6c5709b8450c08b03040a7fa7db625f77921c6820c830",
+  "head": "da517f5da2f3edcc1a1b98dc81ae4591d1ee5a76",
+  "conclusion": "success",
+  "log_derived_result": {
+    "source": "V7 original-cell reanalysis",
+    "chu": {
+      "n": 96,
+      "rows_long": 384,
+      "count_totals": {
+        "min": 88,
+        "max": 100,
+        "n_not_100": 2
+      },
+      "published_F_reproduced": {
+        "richness": 10.204311384416034,
+        "O_first": 31.89779843969882,
+        "richness_after_O": 0.620189184704032,
+        "WS_proportion": 369.81678988394776,
+        "any_competitor": 3.6062404984407315
+      },
+      "R2": {
+        "richness": 0.09792599988278516,
+        "O": 0.25412930085486285,
+        "O_plus_richness": 0.2590703391589494,
+        "all_four_additive": 0.28184723722162996,
+        "A_O_interaction": 0.3466597683680137
+      },
+      "identity_models": {
+        "A": {
+          "presence_only_R2": 0.024807048763200612,
+          "joint_R2": 0.09792743338914633,
+          "identity_delta_after_richness": 0.0000014335063611703447,
+          "identity_after_richness_F": 0.00014778865528460342,
+          "identity_after_richness_p": 0.9903265283712429,
+          "conditional_identity_coefficient": 0.00038525150494847504,
+          "identity_first_F": 2.5575054827855115,
+          "richness_after_identity_F": 7.538413229616035,
+          "identity_after_richness_p_holm": 0.9903265283712429
+        },
+        "O": {
+          "presence_only_R2": 0.25412930085486285,
+          "joint_R2": 0.2590703391589494,
+          "identity_delta_after_richness": 0.16114433927616423,
+          "identity_after_richness_F": 20.22651318300815,
+          "identity_after_richness_p": 0.000019835393846611285,
+          "conditional_identity_coefficient": 0.12916714450906364,
+          "identity_first_F": 31.89779843969882,
+          "richness_after_identity_F": 0.620189184704032,
+          "identity_after_richness_p_holm": 0.00007934157538644514
+        },
+        "S": {
+          "presence_only_R2": 0.0026604013355174816,
+          "joint_R2": 0.1556361458775436,
+          "identity_delta_after_richness": 0.05771014599475843,
+          "identity_after_richness_F": 6.356316120483957,
+          "identity_after_richness_p": 0.013398418853083047,
+          "conditional_identity_coefficient": -0.07729842022922837,
+          "identity_first_F": 0.2930221645504594,
+          "richness_after_identity_F": 16.849068293187674,
+          "identity_after_richness_p_holm": 0.040195256559249146
+        },
+        "V": {
+          "presence_only_R2": 0.0002504862680489106,
+          "joint_R2": 0.12429839755729477,
+          "identity_delta_after_richness": 0.026372397674509607,
+          "identity_after_richness_F": 2.8007633843399997,
+          "identity_after_richness_p": 0.09757988588192693,
+          "conditional_identity_coefficient": -0.05225397578478396,
+          "identity_first_F": 0.026601781775403607,
+          "richness_after_identity_F": 13.173957564677014,
+          "identity_after_richness_p_holm": 0.19515977176385385
+        }
+      },
+      "factorial_simpson_contrasts": {
+        "A": {
+          "difference": 0.043889710233649654,
+          "CI95": [
+            -0.0011980735111424001,
+            0.08897749397844171
+          ],
+          "se": 0.02244089698502819,
+          "df": 49.38482956100162,
+          "p_exploratory": 0.05615904342440438,
+          "eight_background_contrasts": [
+            -0.021812345679012315,
+            -0.015066666666666645,
+            -0.1477666666666666,
+            0.0701333333333334,
+            0.26033002754820933,
+            0.051366666666666616,
+            0.06280000000000002,
+            0.09113333333333337
+          ],
+          "positive_backgrounds": 5,
+          "negative_backgrounds": 3,
+          "p_holm_four_competitors": 0.16847713027321315
+        },
+        "O": {
+          "difference": 0.14047612998673606,
+          "CI95": [
+            0.09538834624194403,
+            0.18556391373152809
+          ],
+          "se": 0.02244089698502819,
+          "df": 49.38482956100164,
+          "p_exploratory": 9.028418065115117e-8,
+          "eight_background_contrasts": [
+            0.06090000000000001,
+            0.03546666666666676,
+            0.04353333333333334,
+            0.13193333333333335,
+            0.34304237322722164,
+            0.10190000000000002,
+            0.2541,
+            0.15293333333333334
+          ],
+          "positive_backgrounds": 8,
+          "negative_backgrounds": 0,
+          "p_holm_four_competitors": 3.611367226046047e-7
+        },
+        "S": {
+          "difference": -0.014373043566982942,
+          "CI95": [
+            -0.059460827311774975,
+            0.03071474017780909
+          ],
+          "se": 0.02244089698502819,
+          "df": 49.38482956100163,
+          "p_exploratory": 0.5248186085610579,
+          "eight_background_contrasts": [
+            0.11243333333333333,
+            -0.1311,
+            0.09506666666666666,
+            -0.03463333333333338,
+            -0.01352098765432097,
+            -0.04589999999999994,
+            -0.10246336088154262,
+            0.005133333333333379
+          ],
+          "positive_backgrounds": 3,
+          "negative_backgrounds": 5,
+          "p_holm_four_competitors": 1
+        },
+        "V": {
+          "difference": 0.004410289766350377,
+          "CI95": [
+            -0.040677493978441656,
+            0.04949807351114241
+          ],
+          "se": 0.02244089698502819,
+          "df": 49.38482956100163,
+          "p_exploratory": 0.8450025819499759,
+          "eight_background_contrasts": [
+            0.1049333333333333,
+            -0.1386,
+            0.07950000000000004,
+            -0.050199999999999995,
+            0.11167901234567897,
+            0.0793,
+            -0.12946336088154264,
+            -0.021866666666666645
+          ],
+          "positive_backgrounds": 4,
+          "negative_backgrounds": 4,
+          "p_holm_four_competitors": 1
+        }
+      },
+      "factorial_WS_fraction_contrasts": {
+        "A": {
+          "difference": -0.04988425925925927,
+          "CI95": [
+            -0.09818906915656248,
+            -0.001579449361956059
+          ],
+          "se": 0.022911823749409508,
+          "df": 17.162833266058314,
+          "p_exploratory": 0.04370032267846413,
+          "eight_background_contrasts": [
+            0.010925925925925895,
+            0.020000000000000018,
+            0.09166666666666656,
+            -0.07666666666666677,
+            -0.21333333333333326,
+            -0.1283333333333333,
+            -0.03833333333333322,
+            -0.06500000000000006
+          ],
+          "positive_backgrounds": 3,
+          "negative_backgrounds": 5,
+          "p_holm_four_competitors": 0.1311009680353924
+        },
+        "O": {
+          "difference": -0.1030324074074074,
+          "CI95": [
+            -0.15133721730471061,
+            -0.0547275975101042
+          ],
+          "se": 0.022911823749409508,
+          "df": 17.16283326605832,
+          "p_exploratory": 0.0003109474769198437,
+          "eight_background_contrasts": [
+            -0.04000000000000015,
+            -0.015000000000000013,
+            -0.03333333333333344,
+            -0.07833333333333325,
+            -0.2642592592592593,
+            -0.16333333333333333,
+            -0.16333333333333322,
+            -0.06666666666666654
+          ],
+          "positive_backgrounds": 0,
+          "negative_backgrounds": 8,
+          "p_holm_four_competitors": 0.0012437899076793747
+        },
+        "S": {
+          "difference": 0.021967592592592622,
+          "CI95": [
+            -0.026337217304710586,
+            0.07027240248989583
+          ],
+          "se": 0.022911823749409508,
+          "df": 17.162833266058318,
+          "p_exploratory": 0.3509783037448728,
+          "eight_background_contrasts": [
+            -0.07333333333333336,
+            0.09000000000000008,
+            -0.06666666666666665,
+            0.02666666666666684,
+            0.007407407407407307,
+            -0.00666666666666671,
+            0.10833333333333339,
+            0.09000000000000008
+          ],
+          "positive_backgrounds": 5,
+          "negative_backgrounds": 3,
+          "p_holm_four_competitors": 0.7019566074897456
+        },
+        "V": {
+          "difference": -0.012615740740740733,
+          "CI95": [
+            -0.06092055063804394,
+            0.035689069156562475
+          ],
+          "se": 0.022911823749409508,
+          "df": 17.162833266058318,
+          "p_exploratory": 0.5889892212397205,
+          "eight_background_contrasts": [
+            -0.07666666666666677,
+            0.08666666666666667,
+            -0.05166666666666664,
+            0.04166666666666685,
+            -0.06759259259259265,
+            -0.08166666666666667,
+            0.033333333333333326,
+            0.015000000000000013
+          ],
+          "positive_backgrounds": 4,
+          "negative_backgrounds": 4,
+          "p_holm_four_competitors": 0.7019566074897456
+        }
+      },
+      "heldout_community_combination_prediction": {
+        "intercept": {
+          "rmse": 0.1438745328549503,
+          "mae": 0.1218228739981181,
+          "rmse_relative_to_richness": 1.0470481514820438
+        },
+        "richness": {
+          "rmse": 0.13740966225030163,
+          "mae": 0.11234170515130608,
+          "rmse_relative_to_richness": 1
+        },
+        "O_identity": {
+          "rmse": 0.1258125037477585,
+          "mae": 0.10170705239625692,
+          "rmse_relative_to_richness": 0.9156015791566529
+        },
+        "all_four_additive": {
+          "rmse": 0.1351247180352793,
+          "mae": 0.10814004173584642,
+          "rmse_relative_to_richness": 0.9833712988038634
+        },
+        "A_O_interaction": {
+          "rmse": 0.1213024131827937,
+          "mae": 0.0961907111235815,
+          "rmse_relative_to_richness": 0.882779356242304
+        },
+        "A_identity": {
+          "rmse": 0.14711693958786062,
+          "mae": 0.12417742537811982,
+          "rmse_relative_to_richness": 1.0706447943950004
+        },
+        "S_identity": {
+          "rmse": 0.14901320707797153,
+          "mae": 0.12648680944242816,
+          "rmse_relative_to_richness": 1.0844448973794376
+        },
+        "V_identity": {
+          "rmse": 0.14921809800972413,
+          "mae": 0.12634539381307058,
+          "rmse_relative_to_richness": 1.0859359928991936
+        }
+      },
+      "any_competitor_raw_simpson": {
+        "difference": 0.11063895656905756,
+        "se": 0.02781801617130507,
+        "welch95": [
+          0.04843468067691356,
+          0.17284323246120156
+        ],
+        "df": 9.74351686912082
+      },
+      "any_competitor_means": {
+        "presence": 0.2478722899023909,
+        "absence": 0.13723333333333335,
+        "n_presence": 90,
+        "n_absence": 6
+      },
+      "density_sanity": {
+        "focal_zero_plates": 0,
+        "WS_zero_estimates": 0,
+        "other_zero_estimates": 1,
+        "total_CFU_mL_range": [
+          439999999.99999994,
+          2779999999.9999995
+        ],
+        "caveat": "absolute morphotype density estimated from total focal plate counts times separate colony sample shares; plate zeros not extinctions"
+      },
+      "interpretation": "factorial competitor contrasts at endpoint; within-study only; no direct measurement of mutation-origin rates, ancestral task trade-offs, or species-general moderator"
+    },
+    "chu_density_O": {
+      "1": {
+        "WS": {
+          "difference": -0.11399581265856806,
+          "CI95": [
+            -0.1847032007325567,
+            -0.043288424584579446
+          ],
+          "se": 0.03474794277971748,
+          "df": 32.851197145593964,
+          "p_exploratory": 0.002457008753504766,
+          "eight_background_contrasts": [
+            -0.2505833218865199,
+            0.11983908952968747,
+            0.12652682933051906,
+            -0.12743758410716133,
+            -0.27294219891767924,
+            -0.3681778373794007,
+            -0.0050151771464719275,
+            -0.13417630069151798
+          ],
+          "positive_backgrounds": 2,
+          "negative_backgrounds": 6,
+          "p_holm_four_competitors": 0.007371026260514299
+        },
+        "non_WS": {
+          "difference": 0.4907236110463046,
+          "CI95": [
+            0.06378964243660878,
+            0.9176575796560004
+          ],
+          "se": 0.17834058456816376,
+          "df": 6.6008071907118575,
+          "p_exploratory": 0.030149202219756893,
+          "eight_background_contrasts": [
+            -0.1117497786956747,
+            0.25688466677067723,
+            0.2809250003308996,
+            1.6001254280899984,
+            0.6771374706307682,
+            0.06750348196374745,
+            0.7876435303788663,
+            0.36731908890115417
+          ],
+          "positive_backgrounds": 7,
+          "negative_backgrounds": 1,
+          "p_holm_four_competitors": 0.12059680887902757
+        },
+        "total": {
+          "difference": -0.04820499895035013,
+          "CI95": [
+            -0.10495956286332578,
+            0.008549564962625524
+          ],
+          "se": 0.028285201146251757,
+          "df": 52.14841013945736,
+          "p_exploratory": 0.09428698058722931,
+          "eight_background_contrasts": [
+            -0.23040561120424563,
+            0.12588938069066025,
+            0.14344935486474597,
+            -0.08960962708552778,
+            -0.12546378218609,
+            -0.17852251758752402,
+            0.07796799041057056,
+            -0.1089451795053904
+          ],
+          "positive_backgrounds": 3,
+          "negative_backgrounds": 5,
+          "p_holm_four_competitors": 0.28286094176168797
+        },
+        "within_population_log_WS_minus_other": {
+          "difference": -0.6047194237048723,
+          "CI95": [
+            -1.0326102572177267,
+            -0.1768285901920179
+          ],
+          "se": 0.18190617013277216,
+          "df": 7.186186645573107,
+          "p_exploratory": 0.012214576306270876,
+          "eight_background_contrasts": [
+            -0.13883354319084362,
+            -0.13704557724098843,
+            -0.1543981710003799,
+            -1.7275630121971615,
+            -0.9500796695484455,
+            -0.4356813193431484,
+            -0.7926587075253376,
+            -0.5014953895926738
+          ],
+          "positive_backgrounds": 0,
+          "negative_backgrounds": 8,
+          "p_holm_four_competitors": 0.048858305225083505
+        }
+      },
+      "100": {
+        "WS": {
+          "difference": -0.11399579393727266,
+          "CI95": [
+            -0.18470316633958764,
+            -0.04328842153495768
+          ],
+          "se": 0.03474793559597889,
+          "df": 32.85120997262898,
+          "p_exploratory": 0.002457007150397919,
+          "eight_background_contrasts": [
+            -0.2505833017971302,
+            0.11983907620191303,
+            0.12652681534238397,
+            -0.1274375738041087,
+            -0.27294215936259114,
+            -0.3681777477144532,
+            -0.005015176083901451,
+            -0.1341762842802936
+          ],
+          "positive_backgrounds": 2,
+          "negative_backgrounds": 6,
+          "p_holm_four_competitors": 0.007371021451193758
+        },
+        "non_WS": {
+          "difference": 0.4490564882671183,
+          "CI95": [
+            0.12412562163472596,
+            0.7739873548995106
+          ],
+          "se": 0.14074272705636232,
+          "df": 7.946943032506307,
+          "p_exploratory": 0.012903001698492012,
+          "eight_background_contrasts": [
+            -0.11174953882173089,
+            0.2568844547480662,
+            0.28092475140700834,
+            1.2667916044297698,
+            0.6771366218262349,
+            0.06750349064771655,
+            0.7876421663344733,
+            0.36731835556540826
+          ],
+          "positive_backgrounds": 7,
+          "negative_backgrounds": 1,
+          "p_holm_four_competitors": 0.051612006793968046
+        },
+        "total": {
+          "difference": -0.04820499494572972,
+          "CI95": [
+            -0.10495955340341989,
+            0.00854956351196045
+          ],
+          "se": 0.028285198445664517,
+          "df": 52.148411553629764,
+          "p_exploratory": 0.0942869764507369,
+          "eight_background_contrasts": [
+            -0.2304055949220043,
+            0.12588937002886347,
+            0.14344934175387714,
+            -0.08960962101441794,
+            -0.125463771380927,
+            -0.17852249910465723,
+            0.07796798333884247,
+            -0.10894516826541434
+          ],
+          "positive_backgrounds": 3,
+          "negative_backgrounds": 5,
+          "p_holm_four_competitors": 0.2828609293522107
+        },
+        "within_population_log_WS_minus_other": {
+          "difference": -0.5630522822043914,
+          "CI95": [
+            -0.8913981944041921,
+            -0.23470637000459071
+          ],
+          "se": 0.1452819405176349,
+          "df": 9.055114161678883,
+          "p_exploratory": 0.003713404658782968,
+          "eight_background_contrasts": [
+            -0.13883376297539907,
+            -0.13704537854615417,
+            -0.1543979360646267,
+            -1.3942291782338807,
+            -0.9500787811888276,
+            -0.4356812383621679,
+            -0.7926573424183742,
+            -0.5014946398457012
+          ],
+          "positive_backgrounds": 0,
+          "negative_backgrounds": 8,
+          "p_holm_four_competitors": 0.014853618635131871
+        }
+      },
+      "10000": {
+        "WS": {
+          "difference": -0.113993921869874,
+          "CI95": [
+            -0.1846997271815288,
+            -0.04328811655821921
+          ],
+          "se": 0.03474721725449146,
+          "df": 32.852492623520384,
+          "p_exploratory": 0.0024568468555274917,
+          "eight_background_contrasts": [
+            -0.25058129287618947,
+            0.11983774344100162,
+            0.12652541654514948,
+            -0.1274365435077307,
+            -0.2729382039367394,
+            -0.3681687816166459,
+            -0.005015069828496976,
+            -0.1341746431793407
+          ],
+          "positive_backgrounds": 2,
+          "negative_backgrounds": 6,
+          "p_holm_four_competitors": 0.0073705405665824755
+        },
+        "non_WS": {
+          "difference": 0.40734422342464605,
+          "CI95": [
+            0.17604940371950084,
+            0.6386390431297913
+          ],
+          "se": 0.10622102178321347,
+          "df": 12.066274215485073,
+          "p_exploratory": 0.0023516127777016248,
+          "eight_background_contrasts": [
+            -0.11172555792291039,
+            0.25686325468299565,
+            0.28089986184519233,
+            0.9334092575639987,
+            0.6770517587310243,
+            0.06750435890108264,
+            0.7875058143293279,
+            0.36724503926645724
+          ],
+          "positive_backgrounds": 7,
+          "negative_backgrounds": 1,
+          "p_holm_four_competitors": 0.009406451110806499
+        },
+        "total": {
+          "difference": -0.04820459448738301,
+          "CI95": [
+            -0.10495860742290448,
+            0.00854941844813846
+          ],
+          "se": 0.028284928390059368,
+          "df": 52.148552967933675,
+          "p_exploratory": 0.09428656280952141,
+          "eight_background_contrasts": [
+            -0.23040396671003904,
+            0.12588830385965188,
+            0.14344803067960576,
+            -0.08960901390740972,
+            -0.12546269087514617,
+            -0.17852065083826574,
+            0.07796727617279586,
+            -0.10894404428025695
+          ],
+          "positive_backgrounds": 3,
+          "negative_backgrounds": 5,
+          "p_holm_four_competitors": 0.28285968842856424
+        },
+        "within_population_log_WS_minus_other": {
+          "difference": -0.52133814529452,
+          "CI95": [
+            -0.7610041071963755,
+            -0.28167218339266464
+          ],
+          "se": 0.11222763994258295,
+          "df": 14.677626269201598,
+          "p_exploratory": 0.0003352225644108987,
+          "eight_background_contrasts": [
+            -0.13885573495328019,
+            -0.13702551124199325,
+            -0.15437444530004252,
+            -1.0608458010717308,
+            -0.9499899626677635,
+            -0.4356731405177277,
+            -0.7925208841578254,
+            -0.5014196824457968
+          ],
+          "positive_backgrounds": 0,
+          "negative_backgrounds": 8,
+          "p_holm_four_competitors": 0.0013408902576435948
+        }
+      }
+    },
+    "howells": {
+      "n_cocultures": 5,
+      "n_Pf_mono": 4,
+      "n_Ecoli_mono": 5,
+      "Pf_population_derived_metrics": [
+        {
+          "culture": "c1",
+          "regime": "co",
+          "within_species_simpson": [
+            0.19284149013878737,
+            0.375
+          ],
+          "WS_share_within_Pf": [
+            0.8918918918918919,
+            0.75
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            37,
+            8
+          ]
+        },
+        {
+          "culture": "c2",
+          "regime": "co",
+          "within_species_simpson": [
+            0.24489795918367352,
+            0.5
+          ],
+          "WS_share_within_Pf": [
+            0.8571428571428571,
+            0.5
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            42,
+            6
+          ]
+        },
+        {
+          "culture": "c3",
+          "regime": "co",
+          "within_species_simpson": [
+            0.31999999999999984,
+            0.48
+          ],
+          "WS_share_within_Pf": [
+            0.8,
+            0.6
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            40,
+            10
+          ]
+        },
+        {
+          "culture": "c4",
+          "regime": "co",
+          "within_species_simpson": [
+            0.31999999999999984,
+            0.31999999999999984
+          ],
+          "WS_share_within_Pf": [
+            0.8,
+            0.8
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            20,
+            10
+          ]
+        },
+        {
+          "culture": "c5",
+          "regime": "co",
+          "within_species_simpson": [
+            0.3598615916955018,
+            0.48
+          ],
+          "WS_share_within_Pf": [
+            0.7647058823529411,
+            0.6
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            17,
+            5
+          ]
+        },
+        {
+          "culture": "p1",
+          "regime": "mono",
+          "within_species_simpson": [
+            0.4765277777777779,
+            0.4785969084423306
+          ],
+          "WS_share_within_Pf": [
+            0.39166666666666666,
+            0.603448275862069
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            120,
+            58
+          ]
+        },
+        {
+          "culture": "p3",
+          "regime": "mono",
+          "within_species_simpson": [
+            0.222725215029425,
+            0.46400951814396196
+          ],
+          "WS_share_within_Pf": [
+            0.1276595744680851,
+            0.6341463414634146
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            47,
+            41
+          ]
+        },
+        {
+          "culture": "p4",
+          "regime": "mono",
+          "within_species_simpson": [
+            0.34818825489379424,
+            0.49048751486325803
+          ],
+          "WS_share_within_Pf": [
+            0.22448979591836735,
+            0.5689655172413793
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            49,
+            58
+          ]
+        },
+        {
+          "culture": "p5",
+          "regime": "mono",
+          "within_species_simpson": [
+            0.24489795918367352,
+            0.4784620861516554
+          ],
+          "WS_share_within_Pf": [
+            0.14285714285714285,
+            0.6037735849056604
+          ],
+          "morphotypes_detected_week8": 2,
+          "focal_colonies_sampled": [
+            70,
+            53
+          ]
+        }
+      ],
+      "Pf_week8_binary_endpoint": {
+        "co": 5,
+        "mono": 4
+      },
+      "Pf_week8_simpson": {
+        "co_mean": 0.43099999999999994,
+        "mono_mean": 0.47788900690030156,
+        "difference": -0.04688900690030162,
+        "se": 0.03578196956970973,
+        "welch95": [
+          -0.1445116465005778,
+          0.05073363269997454
+        ],
+        "df": 4.186814696300106,
+        "permutation": {
+          "difference": -0.04688900690030162,
+          "two_sided_p": 0.4126984126984127,
+          "n_allocations": 126,
+          "assumption": "exchangeable independent founding microcosms; post-source exploratory"
+        }
+      },
+      "Pf_change_simpson": {
+        "co_mean": 0.1434797917964075,
+        "mono_mean": 0.15480420517913385,
+        "difference": -0.011324413382726356,
+        "se": 0.06975084465141079,
+        "welch95": [
+          -0.18235559492408376,
+          0.15970676815863105
+        ],
+        "df": 5.948757171489198,
+        "permutation": {
+          "difference": -0.011324413382726356,
+          "two_sided_p": 0.873015873015873,
+          "n_allocations": 126,
+          "assumption": "exchangeable independent founding microcosms; post-source exploratory"
+        }
+      },
+      "Pf_week8_WS_share": {
+        "co_mean": 0.6500000000000001,
+        "mono_mean": 0.6025834298681308,
+        "difference": 0.047416570131869284,
+        "se": 0.056368243028439194,
+        "welch95": [
+          -0.10285008762153788,
+          0.19768322788527645
+        ],
+        "df": 4.4661760208047525,
+        "permutation": {
+          "difference": 0.047416570131869284,
+          "two_sided_p": 0.4523809523809524,
+          "n_allocations": 126,
+          "assumption": "exchangeable independent founding microcosms; post-source exploratory"
+        }
+      },
+      "Pf_change_WS_share": {
+        "co_mean": -0.17274812627753805,
+        "mono_mean": 0.3809151348905653,
+        "difference": -0.5536632611681034,
+        "se": 0.08730411080391579,
+        "welch95": [
+          -0.7635549742772934,
+          -0.3437715480589134
+        ],
+        "df": 6.473868473246493,
+        "permutation": {
+          "difference": -0.5536632611681034,
+          "two_sided_p": 0.007936507936507936,
+          "n_allocations": 126,
+          "assumption": "exchangeable independent founding microcosms; post-source exploratory"
+        }
+      },
+      "Ecoli_mono_endpoint": [
+        {
+          "culture": "e1",
+          "small_share_week8": 0.35555555555555557,
+          "simpson_week8": 0.45827160493827157,
+          "morphotypes_detected_week8": 2,
+          "week1_small_cell_blank": true
+        },
+        {
+          "culture": "e2",
+          "small_share_week8": 0.13636363636363635,
+          "simpson_week8": 0.23553719008264462,
+          "morphotypes_detected_week8": 2,
+          "week1_small_cell_blank": true
+        },
+        {
+          "culture": "e3",
+          "small_share_week8": 0.32,
+          "simpson_week8": 0.4351999999999999,
+          "morphotypes_detected_week8": 2,
+          "week1_small_cell_blank": true
+        },
+        {
+          "culture": "e4",
+          "small_share_week8": 0.19230769230769232,
+          "simpson_week8": 0.3106508875739644,
+          "morphotypes_detected_week8": 2,
+          "week1_small_cell_blank": true
+        },
+        {
+          "culture": "e5",
+          "small_share_week8": 0.35714285714285715,
+          "simpson_week8": 0.4591836734693877,
+          "morphotypes_detected_week8": 2,
+          "week1_small_cell_blank": true
+        }
+      ],
+      "Ecoli_mono_with_both_morphotypes": 5,
+      "Ecoli_co_morphotype_status": "not separate SCV and LCV columns; original paper reports no observed SCV; counts alone do not independently verify SCV absence",
+      "scope": "one experiment, two species sharing five co-cultures; no independent extra study or repeated-week replication"
+    },
+    "meta_pool_performed": false
+  }
+}

@@ -1,0 +1,26 @@
+name: Chapter 2 Chu density mechanism V10
+on:
+  pull_request:
+    paths:
+      - 'scripts/chapter2_chu_density_transfer_v10.py'
+      - '.github/workflows/chapter2-chu-density-v10.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy openpyxl
+      - run: python scripts/chapter2_chu_density_transfer_v10.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chapter2-chu-density-v10
+          path: chapter2_chu_density_transfer_v10.json
+          if-no-files-found: warn

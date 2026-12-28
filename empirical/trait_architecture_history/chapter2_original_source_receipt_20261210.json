@@ -1,0 +1,33 @@
+{
+  "source_run": 48310228729,
+  "source_job": 148325127581,
+  "source_artifact": 16288417146,
+  "verified_head": "e70c5bad2c9d329dfe275778facc657dca4d3f09",
+  "source_run_conclusion": "success",
+  "ci_run": 48310228323,
+  "scope_run": 48310228358,
+  "files": [
+    {
+      "programme": "CHU2021",
+      "id": 27693381,
+      "name": "data.txt",
+      "bytes": 24944,
+      "sha256": "25797df7f80c7d55dda6c727f8b445cee931ca3bd56c661399a45e103c87ff93"
+    },
+    {
+      "programme": "CHU2021",
+      "id": 27693384,
+      "name": "PF_diversification_in_community.R",
+      "bytes": 18066,
+      "sha256": "f82de1298e7b686f7359601e5b2c539db81e5afdeced1b50e93d5cff6d349e25"
+    },
+    {
+      "programme": "HOWELLS2025",
+      "id": 52114274,
+      "name": "SupplementaryDataFile.xlsx",
+      "bytes": 104373,
+      "sha256": "48f769eb2b49fb02e5a468a0c991d70557848fb79b99629cbd5683233bfbb328"
+    }
+  ],
+  "state": "verified bytes downloaded in GitHub Actions; V5 receipt was schema-only, not a raw-data reanalysis"
+}

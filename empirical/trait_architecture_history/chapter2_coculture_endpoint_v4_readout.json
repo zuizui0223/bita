@@ -1,0 +1,64 @@
+{
+  "schema": "chapter2_coculture_endpoint_v4_result",
+  "independent_programmes": 2,
+  "founding_population_arm_counts_total": 18,
+  "within": [
+    {
+      "programme": "ALTAMEEMI2024",
+      "rd": 1,
+      "newcombe95_unpaired": [
+        0.3071897350036086,
+        1
+      ],
+      "fisher_two_sided_unpaired": 0.02857142857142857
+    },
+    {
+      "programme": "HOWELLS2025",
+      "rd": -1,
+      "newcombe95_unpaired": [
+        -1,
+        -0.38554900569034356
+      ],
+      "fisher_two_sided_unpaired": 0.007936507936507936
+    }
+  ],
+  "altameemi_paired_two_sided_sign_p": 0.125,
+  "heterogeneity": {
+    "model": "independent binomial arms with one common odds ratio across two studies; condition on per-study event totals and total co-culture event count; exploratory exact conditional test of study by treatment association",
+    "support_altameemi_co_events": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weights": [
+      25,
+      1600,
+      3600,
+      400,
+      1
+    ],
+    "total_weight": 5626,
+    "observed_altameemi_co_events": 4,
+    "probability_ordered_exact_p": 0.00017774617845716317,
+    "conservative_doubled_upper_tail_p": 0.00035549235691432633,
+    "ratio_of_odds_ratios_mle": "positive infinity (complete separation)",
+    "exact_conditional_central95_lower_ratio_of_odds_ratios": 16.135079292505004,
+    "exact_conditional_central95_upper_ratio_of_odds_ratios": "unbounded",
+    "conditional_assumption": "within-arm independent populations, no pairing; Al-Tameemi potential pairing means p and CI are conditional reference only, not a confirmed inferential result",
+    "rd_difference_observed": 2
+  },
+  "soil_specialization": {
+    "d_from_two_group_F_if_ordinary_unadjusted_ANOVA": 1.8281137820168634,
+    "g_exact_J": 1.6868839633773791,
+    "not_pooled": true
+  },
+  "meta_pool": {
+    "common_pooled_effect_reported": false,
+    "random_effects_mean_estimated": false,
+    "moderator_identified": false,
+    "reason": "opposite complete separation, k=2, different partner/detection/time, possible pairing; no study-population generality"
+  },
+  "raw_replicates_newly_acquired": 0
+}

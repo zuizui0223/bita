@@ -1,0 +1,1079 @@
+{
+  "run_id": 48578207471,
+  "job_id": 149264368161,
+  "artifact_id": 16418859621,
+  "artifact_digest": "sha256:bffdae999df37f546ed72905cd78840afcd77ffa52c6c967ff0c2ce042c9d9cd",
+  "head": "e63d1ce8fa0dd2489d226c85ee56268403971977",
+  "conclusion": "success",
+  "log_derived_result": {
+    "analysis": "V11 original cell Padfield and pilot log-ratio synthesis",
+    "padfield": {
+      "source": {
+        "doi": "10.1038/s41396-020-00755-3",
+        "repository": "padpadpadpad/Padfield_2020_ISME_preadaptation_diversity_effect",
+        "commit": "d66645c02e0b1b12ae9e8b7543a0070fe47a9d2f",
+        "path": "data/resource_use_data.csv",
+        "git_blob_sha1": "aa339a5c7fd2e4fccf721d800ec3d487ee7fa1c9",
+        "bytes": 1864406,
+        "sha256": "646b6a0cdc3669d1a2794f0fb4c7e7bf20ff0740d0b830d7e524b484b4cf50e5"
+      },
+      "n_rows": 14912,
+      "endpoint_rows": 1664,
+      "substrates": [
+        "4-hydroxy benzoic acid",
+        "d-galactonic cis-gamma-lactone",
+        "d-galacturonic acid",
+        "d-glucosaminic acid",
+        "d-mannitol",
+        "d-xylose",
+        "dml-alpha-glycerol phosphate",
+        "gamma-amino butyric acid",
+        "glycyl-l-glutamic acid",
+        "itaconic acid",
+        "l-arginine",
+        "l-asparagine",
+        "l-serine",
+        "n-acetyl-d-glucosamine",
+        "putrescine",
+        "pyruvic acid methyl ester",
+        "tween 40",
+        "tween 80"
+      ],
+      "source_expected_48_evolved_clone_ids": 48,
+      "all_source_evolved_clone_ids": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "endpoint_evolved_clone_ids": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "expected_evolved_ids_absent_at_endpoint": [
+        "24"
+      ],
+      "author_removed_clone_ids": [
+        "33",
+        "45"
+      ],
+      "population_values": [
+        {
+          "regime": "ancestor",
+          "population": "ancestor",
+          "n_clones": 5,
+          "sample_ids": [
+            "anc1",
+            "anc2",
+            "anc3",
+            "anc4",
+            "anc5"
+          ],
+          "VP": 0.2840922908146531,
+          "VG": 0.002362827777777778,
+          "I_author": 0.00018308999958909365,
+          "R_author": 0.005362489445048369,
+          "I_pairmean": 0.0016478099963018428,
+          "R_pairmean": 0.0011916643211218596,
+          "one_minus_mean_Pearson": 0.008165385938233316,
+          "relative_profile_VP": 0.4472572966994857,
+          "mean_OD": 0.5733222222222222
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b1",
+          "n_clones": 4,
+          "sample_ids": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "VP": 0.3799249056836236,
+          "VG": 0.004306703703703705,
+          "I_author": 0.0007162366951754455,
+          "R_author": 0.002135389810156311,
+          "I_pairmean": 0.0035811834758772278,
+          "R_pairmean": 0.0008541559240625244,
+          "one_minus_mean_Pearson": 0.014696890075207544,
+          "relative_profile_VP": 0.6119877493403347,
+          "mean_OD": 0.5777222222222222
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b2",
+          "n_clones": 4,
+          "sample_ids": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "VP": 0.3995828401354731,
+          "VG": 0.00466465277777778,
+          "I_author": 0.000611173773101838,
+          "R_author": 0.004050142328227599,
+          "I_pairmean": 0.00305586886550919,
+          "R_pairmean": 0.0016200569312910399,
+          "one_minus_mean_Pearson": 0.013223682249777343,
+          "relative_profile_VP": 0.5887647922853744,
+          "mean_OD": 0.5688472222222222
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b3",
+          "n_clones": 4,
+          "sample_ids": [
+            "10",
+            "11",
+            "12",
+            "9"
+          ],
+          "VP": 0.4878380353236193,
+          "VG": 0.007323097222222221,
+          "I_author": 0.0003850903909755482,
+          "R_author": 0.010229547142822442,
+          "I_pairmean": 0.001925451954877741,
+          "R_pairmean": 0.004091818857128977,
+          "one_minus_mean_Pearson": 0.008919585710881176,
+          "relative_profile_VP": 0.482148633262584,
+          "mean_OD": 0.5519305555555556
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b4",
+          "n_clones": 4,
+          "sample_ids": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "VP": 0.37190745865629893,
+          "VG": 0.003932847222222223,
+          "I_author": 0.0005530956281166714,
+          "R_author": 0.004399857390765051,
+          "I_pairmean": 0.002765478140583357,
+          "R_pairmean": 0.0017599429563060203,
+          "one_minus_mean_Pearson": 0.012545723247866328,
+          "relative_profile_VP": 0.5445138128137149,
+          "mean_OD": 0.5771527777777777
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b5",
+          "n_clones": 4,
+          "sample_ids": [
+            "17",
+            "18",
+            "19",
+            "20"
+          ],
+          "VP": 0.3221433448980152,
+          "VG": 0.0029856898148148143,
+          "I_author": 0.00042829906067395895,
+          "R_author": 0.004068709485329735,
+          "I_pairmean": 0.0021414953033697948,
+          "R_pairmean": 0.0016274837941318938,
+          "one_minus_mean_Pearson": 0.01040031623949659,
+          "relative_profile_VP": 0.5597920574908947,
+          "mean_OD": 0.5749583333333333
+        },
+        {
+          "regime": "with_community",
+          "population": "wt-b6",
+          "n_clones": 3,
+          "sample_ids": [
+            "21",
+            "22",
+            "23"
+          ],
+          "VP": 0.46748175000876296,
+          "VG": 0.00696522222222222,
+          "I_author": 0.003061611919247071,
+          "R_author": 0.002069467355691373,
+          "I_pairmean": 0.006123223838494142,
+          "R_pairmean": 0.002069467355691373,
+          "one_minus_mean_Pearson": 0.030347407752309485,
+          "relative_profile_VP": 0.7679240183348702,
+          "mean_OD": 0.5845555555555556
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-1",
+          "n_clones": 4,
+          "sample_ids": [
+            "25",
+            "26",
+            "27",
+            "28"
+          ],
+          "VP": 0.6671100776684916,
+          "VG": 0.015095263888888885,
+          "I_author": 0.0008042363603704453,
+          "R_author": 0.018513011197710372,
+          "I_pairmean": 0.0040211818018522265,
+          "R_pairmean": 0.0074052044790841485,
+          "one_minus_mean_Pearson": 0.015028782110500108,
+          "relative_profile_VP": 0.509952223284805,
+          "mean_OD": 0.7184861111111112
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-2",
+          "n_clones": 4,
+          "sample_ids": [
+            "29",
+            "30",
+            "31",
+            "32"
+          ],
+          "VP": 0.31865879083856036,
+          "VG": 0.002868462962962962,
+          "I_author": 0.00039416474806683804,
+          "R_author": 0.0032261481828605772,
+          "I_pairmean": 0.0019708237403341902,
+          "R_pairmean": 0.0012904592731442309,
+          "one_minus_mean_Pearson": 0.0063416888287137025,
+          "relative_profile_VP": 0.3656053569179872,
+          "mean_OD": 0.7501944444444444
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-3",
+          "n_clones": 3,
+          "sample_ids": [
+            "34",
+            "35",
+            "36"
+          ],
+          "VP": 0.4213240370986145,
+          "VG": 0.005019462962962962,
+          "I_author": 0.0021060932810238347,
+          "R_author": 0.0019830756776476836,
+          "I_pairmean": 0.004212186562047669,
+          "R_pairmean": 0.0019830756776476836,
+          "one_minus_mean_Pearson": 0.012894402450530121,
+          "relative_profile_VP": 0.5303252852058402,
+          "mean_OD": 0.7702037037037033
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-4",
+          "n_clones": 4,
+          "sample_ids": [
+            "37",
+            "38",
+            "39",
+            "40"
+          ],
+          "VP": 0.5985469970916348,
+          "VG": 0.010785291666666667,
+          "I_author": 0.0018105615797335388,
+          "R_author": 0.010815942805136598,
+          "I_pairmean": 0.009052807898667694,
+          "R_pairmean": 0.004326377122054639,
+          "one_minus_mean_Pearson": 0.03139677322736537,
+          "relative_profile_VP": 0.7928397727918526,
+          "mean_OD": 0.7307638888888889
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-5",
+          "n_clones": 4,
+          "sample_ids": [
+            "41",
+            "42",
+            "43",
+            "44"
+          ],
+          "VP": 0.30078134395434025,
+          "VG": 0.002602453703703703,
+          "I_author": 0.0004270689156841939,
+          "R_author": 0.0015044100054986452,
+          "I_pairmean": 0.0021353445784209695,
+          "R_pairmean": 0.0006017640021994581,
+          "one_minus_mean_Pearson": 0.006105028815899379,
+          "relative_profile_VP": 0.34936206639373163,
+          "mean_OD": 0.7676944444444443
+        },
+        {
+          "regime": "without_community",
+          "population": "wt-6",
+          "n_clones": 3,
+          "sample_ids": [
+            "46",
+            "47",
+            "48"
+          ],
+          "VP": 0.5726057275526139,
+          "VG": 0.009676296296296296,
+          "I_author": 0.004013522872082003,
+          "R_author": 0.0017303594920641228,
+          "I_pairmean": 0.008027045744164006,
+          "R_pairmean": 0.0017303594920641228,
+          "one_minus_mean_Pearson": 0.022496428580010146,
+          "relative_profile_VP": 0.6852888422600741,
+          "mean_OD": 0.7647777777777778
+        }
+      ],
+      "primary": {
+        "VP": {
+          "co_mean": 0.4048130557842988,
+          "mono_mean": 0.4798378290340426,
+          "co_sd": 0.06226451164964338,
+          "mono_sd": 0.1544230654626837,
+          "difference": -0.07502477324974377,
+          "variance": 0.004620558759643479,
+          "variance_co_mean": 0.0006461449018280961,
+          "variance_mono_mean": 0.0039744138578153825,
+          "welch_df": 6.5838974941136765,
+          "CI95": [
+            -0.23784178573205875,
+            0.0877922392325712
+          ],
+          "F_equal_variance": 1.218189594370569,
+          "p_equal_variance": 0.2955668781415193,
+          "hedges_g": -0.5880019985132202,
+          "permutation": {
+            "p": 0.2792207792207792,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.2840922908146531,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "VG": {
+          "co_mean": 0.005029702160493827,
+          "mono_mean": 0.007674538580246912,
+          "co_sd": 0.001734529553726575,
+          "mono_sd": 0.0049924907048918615,
+          "difference": -0.002644836419753085,
+          "variance": 0.000004655592701863758,
+          "variance_co_mean": 5.014321287918186e-7,
+          "variance_mono_mean": 0.000004154160573071939,
+          "welch_df": 6.1897258210099215,
+          "CI95": [
+            -0.007885513529056174,
+            0.002595840689550005
+          ],
+          "F_equal_variance": 1.5025282783977145,
+          "p_equal_variance": 0.24836641363473863,
+          "hedges_g": -0.6530293286736847,
+          "permutation": {
+            "p": 0.24891774891774893,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.002362827777777778,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "I_author": {
+          "co_mean": 0.0009592512445484221,
+          "mono_mean": 0.001592607959493476,
+          "co_sd": 0.0010369829020722187,
+          "mono_sd": 0.0013847943632148893,
+          "difference": -0.0006333567149450539,
+          "variance": 4.988314945969752e-7,
+          "variance_co_mean": 1.7922225653168678e-7,
+          "variance_mono_mean": 3.1960923806528843e-7,
+          "welch_df": 9.266090547558584,
+          "CI95": [
+            -0.002224106549412726,
+            0.000957393119522618
+          ],
+          "F_equal_variance": 0.8041607891861099,
+          "p_equal_variance": 0.3909295948038617,
+          "hedges_g": -0.4777413208864039,
+          "permutation": {
+            "p": 0.37662337662337664,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.00018308999958909365,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "I_pairmean": {
+          "co_mean": 0.0032654502631185756,
+          "mono_mean": 0.004903231720914458,
+          "co_sd": 0.0015244227742278193,
+          "mono_sd": 0.0029830510480476267,
+          "difference": -0.0016377814577958828,
+          "variance": 0.0000018704097249737474,
+          "variance_co_mean": 3.873107990974068e-7,
+          "variance_mono_mean": 0.0000014830989258763406,
+          "welch_df": 7.44476577550463,
+          "CI95": [
+            -0.004832954361416097,
+            0.0015573914458243319
+          ],
+          "F_equal_variance": 1.4340858410248352,
+          "p_equal_variance": 0.2587135844697037,
+          "hedges_g": -0.6379827457829707,
+          "permutation": {
+            "p": 0.2532467532467532,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.0016478099963018428,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "R_author": {
+          "co_mean": 0.004492185585498752,
+          "mono_mean": 0.0062954912268196675,
+          "co_sd": 0.0029908067918681986,
+          "mono_sd": 0.006950035371510402,
+          "difference": -0.0018033056413209155,
+          "variance": 0.000009541319488588446,
+          "variance_co_mean": 0.0000014908208777141576,
+          "variance_mono_mean": 0.000008050498610874288,
+          "welch_df": 6.790437249928062,
+          "CI95": [
+            -0.009153344782287444,
+            0.005546733499645613
+          ],
+          "F_equal_variance": 0.3408240589689057,
+          "p_equal_variance": 0.5722861287289079,
+          "hedges_g": -0.31101868552868756,
+          "permutation": {
+            "p": 0.6904761904761905,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.005362489445048369,
+          "evolved_above_ancestor_count": 3,
+          "n_evolved_populations": 12
+        },
+        "R_pairmean": {
+          "co_mean": 0.002003820969768638,
+          "mono_mean": 0.002889540007699047,
+          "co_sd": 0.0010985586316050449,
+          "mono_sd": 0.0025460589862674643,
+          "difference": -0.0008857190379304089,
+          "variance": 0.000001281541238104543,
+          "variance_co_mean": 2.011385111789915e-7,
+          "variance_mono_mean": 0.0000010804027269255514,
+          "welch_df": 6.799335780405498,
+          "CI95": [
+            -0.0035786946045027928,
+            0.001807256528641975
+          ],
+          "F_equal_variance": 0.6121521421446237,
+          "p_equal_variance": 0.4521075205980036,
+          "hedges_g": -0.41682239649631997,
+          "permutation": {
+            "p": 0.538961038961039,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.0011916643211218596,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "one_minus_mean_Pearson": {
+          "co_mean": 0.015022267545923076,
+          "mono_mean": 0.015710517335503136,
+          "co_sd": 0.007783818253663525,
+          "mono_sd": 0.009803497728622736,
+          "difference": -0.0006882497895800595,
+          "variance": 0.00002611606572019611,
+          "variance_co_mean": 0.000010097971101010915,
+          "variance_mono_mean": 0.000016018094619185193,
+          "welch_df": 9.511253364163805,
+          "CI95": [
+            -0.012154716112279484,
+            0.010778216533119365
+          ],
+          "F_equal_variance": 0.018137792190141538,
+          "p_equal_variance": 0.8955396795157423,
+          "hedges_g": -0.07174862296630831,
+          "permutation": {
+            "p": 0.9004329004329005,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.008165385938233316,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "relative_profile_VP": {
+          "co_mean": 0.5925218439212955,
+          "mono_mean": 0.5388955911423817,
+          "co_sd": 0.09666148695473956,
+          "mono_sd": 0.17480404019038276,
+          "difference": 0.05362625277891375,
+          "variance": 0.006649982587863707,
+          "variance_co_mean": 0.0015572405100502144,
+          "variance_mono_mean": 0.0050927420778134926,
+          "welch_df": 7.796311382710004,
+          "CI95": [
+            -0.13528106559181896,
+            0.24253357114964647
+          ],
+          "F_equal_variance": 0.43244849879100083,
+          "p_equal_variance": 0.5256369606358213,
+          "hedges_g": 0.35033905674333826,
+          "permutation": {
+            "p": 0.5108225108225108,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.4472572966994857,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "mean_OD": {
+          "co_mean": 0.5725277777777779,
+          "mono_mean": 0.7503533950617284,
+          "co_sd": 0.011284856836803936,
+          "mono_sd": 0.02145743399103555,
+          "difference": -0.17782561728395052,
+          "variance": 0.00009796157788446807,
+          "variance_co_mean": 0.000021224665637860087,
+          "variance_mono_mean": 0.00007673691224660798,
+          "welch_df": 7.56934057909571,
+          "CI95": [
+            -0.20087743895771004,
+            -0.154773795610191
+          ],
+          "F_equal_variance": 322.79951839599494,
+          "p_equal_variance": 6.105156738279271e-9,
+          "hedges_g": -9.571671792531433,
+          "permutation": {
+            "p": 0.0021645021645021645,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.5733222222222222,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        }
+      },
+      "including_author_excluded_clones_fixed_substrates": {
+        "VP": {
+          "co_mean": 0.4048130557842988,
+          "mono_mean": 0.9969874723247144,
+          "co_sd": 0.06226451164964338,
+          "mono_sd": 0.8345249111724266,
+          "difference": -0.5921744165404156,
+          "variance": 0.11671811612971918,
+          "variance_co_mean": 0.0006461449018280961,
+          "variance_mono_mean": 0.11607197122789108,
+          "welch_df": 5.055665883187944,
+          "CI95": [
+            -1.4674883869018776,
+            0.2831395538210464
+          ],
+          "F_equal_variance": 3.0044225458132856,
+          "p_equal_variance": 0.1137030282634068,
+          "hedges_g": -0.9234255050266763,
+          "permutation": {
+            "p": 0.09307359307359307,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.2840922908146531,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "VG": {
+          "co_mean": 0.005029702160493827,
+          "mono_mean": 0.06731230709876544,
+          "co_sd": 0.001734529553726575,
+          "mono_sd": 0.09576794215935958,
+          "difference": -0.06228260493827162,
+          "variance": 0.0015290845563685322,
+          "variance_co_mean": 5.014321287918186e-7,
+          "variance_mono_mean": 0.0015285831242397403,
+          "welch_df": 5.003280371651904,
+          "CI95": [
+            -0.1627815601380762,
+            0.03821635026153296
+          ],
+          "F_equal_variance": 2.536892326680389,
+          "p_equal_variance": 0.14229778686144437,
+          "hedges_g": -0.8485401116825269,
+          "permutation": {
+            "p": 0.07575757575757576,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.002362827777777778,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "I_author": {
+          "co_mean": 0.0009592512445484221,
+          "mono_mean": 0.0023488772693819075,
+          "co_sd": 0.0010369829020722187,
+          "mono_sd": 0.0038080657906277428,
+          "difference": -0.0013896260248334852,
+          "variance": 0.0000025961164341565695,
+          "variance_co_mean": 1.7922225653168678e-7,
+          "variance_mono_mean": 0.000002416894177624883,
+          "welch_df": 5.737484242244905,
+          "CI95": [
+            -0.005376347881603684,
+            0.0025970958319367133
+          ],
+          "F_equal_variance": 0.7438266109670386,
+          "p_equal_variance": 0.4086445312172391,
+          "hedges_g": -0.45947005793303886,
+          "permutation": {
+            "p": 0.5692640692640693,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.00018308999958909365,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "I_pairmean": {
+          "co_mean": 0.0032654502631185756,
+          "mono_mean": 0.011744386346909538,
+          "co_sd": 0.0015244227742278193,
+          "mono_sd": 0.019040328953138716,
+          "difference": -0.008478936083790963,
+          "variance": 0.00006080966523971947,
+          "variance_co_mean": 3.873107990974068e-7,
+          "variance_mono_mean": 0.00006042235444062207,
+          "welch_df": 5.064097946725797,
+          "CI95": [
+            -0.02844840095474712,
+            0.011490528787165194
+          ],
+          "F_equal_variance": 1.1822521441222142,
+          "p_equal_variance": 0.30241023873627987,
+          "hedges_g": -0.5792638342142207,
+          "permutation": {
+            "p": 0.29653679653679654,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.0016478099963018428,
+          "evolved_above_ancestor_count": 12,
+          "n_evolved_populations": 12
+        },
+        "R_author": {
+          "co_mean": 0.004492185585498752,
+          "mono_mean": 0.0886767465515816,
+          "co_sd": 0.0029908067918681986,
+          "mono_sd": 0.15769668641572981,
+          "difference": -0.08418456096608284,
+          "variance": 0.004146198305294553,
+          "variance_co_mean": 0.0000014908208777141576,
+          "variance_mono_mean": 0.004144707484416838,
+          "welch_df": 5.003596926177395,
+          "CI95": [
+            -0.24967106184277463,
+            0.08130193991060894
+          ],
+          "F_equal_variance": 1.7092863831433756,
+          "p_equal_variance": 0.2203380978988854,
+          "hedges_g": -0.6965122769816711,
+          "permutation": {
+            "p": 0.08874458874458875,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.005362489445048369,
+          "evolved_above_ancestor_count": 5,
+          "n_evolved_populations": 12
+        },
+        "R_pairmean": {
+          "co_mean": 0.002003820969768638,
+          "mono_mean": 0.03547069862063264,
+          "co_sd": 0.0010985586316050449,
+          "mono_sd": 0.06307867456629193,
+          "difference": -0.033466877650864,
+          "variance": 0.0006633543360178729,
+          "variance_co_mean": 2.011385111789915e-7,
+          "variance_mono_mean": 0.0006631531975066939,
+          "welch_df": 5.003033062246123,
+          "CI95": [
+            -0.0996618544031779,
+            0.032728099101449894
+          ],
+          "F_equal_variance": 1.688436841193306,
+          "p_equal_variance": 0.22296415739257427,
+          "hedges_g": -0.6922512829619246,
+          "permutation": {
+            "p": 0.09956709956709957,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.0011916643211218596,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "one_minus_mean_Pearson": {
+          "co_mean": 0.015022267545923076,
+          "mono_mean": 0.12882307727381206,
+          "co_sd": 0.007783818253663525,
+          "mono_sd": 0.18841491620855294,
+          "difference": -0.11380080972788899,
+          "variance": 0.0059267947460803485,
+          "variance_co_mean": 0.000010097971101010915,
+          "variance_mono_mean": 0.005916696774979338,
+          "welch_df": 5.017066856849078,
+          "CI95": [
+            -0.3114964849914285,
+            0.08389486553565052
+          ],
+          "F_equal_variance": 2.185097485160594,
+          "p_equal_variance": 0.17014407213767713,
+          "hedges_g": -0.7875112525339926,
+          "permutation": {
+            "p": 0.2619047619047619,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.008165385938233316,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "relative_profile_VP": {
+          "co_mean": 0.5925218439212955,
+          "mono_mean": 2.1568841878636906,
+          "co_sd": 0.09666148695473956,
+          "mono_sd": 2.9508698322785314,
+          "difference": -1.564362343942395,
+          "variance": 1.4528293683519715,
+          "variance_co_mean": 0.0015572405100502144,
+          "variance_mono_mean": 1.4512721278419214,
+          "welch_df": 5.010730163469845,
+          "CI95": [
+            -4.660776693381016,
+            1.5320520054962259
+          ],
+          "F_equal_variance": 1.6844576496419386,
+          "p_equal_variance": 0.22347012826767898,
+          "hedges_g": -0.6914350767326711,
+          "permutation": {
+            "p": 0.3658008658008658,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.4472572966994857,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        },
+        "mean_OD": {
+          "co_mean": 0.5725277777777779,
+          "mono_mean": 0.694837962962963,
+          "co_sd": 0.011284856836803936,
+          "mono_sd": 0.0760475330901315,
+          "difference": -0.1223101851851851,
+          "variance": 0.0009850958804869677,
+          "variance_co_mean": 0.000021224665637860087,
+          "variance_mono_mean": 0.0009638712148491076,
+          "welch_df": 5.220095575630649,
+          "CI95": [
+            -0.20197856183113627,
+            -0.04264180853923395
+          ],
+          "F_equal_variance": 15.1861171042956,
+          "p_equal_variance": 0.002975790647320959,
+          "hedges_g": -2.0760830929352325,
+          "permutation": {
+            "p": 0.004329004329004329,
+            "allocations": 924
+          },
+          "ancestor_descriptive": 0.5733222222222222,
+          "evolved_above_ancestor_count": 10,
+          "n_evolved_populations": 12
+        }
+      },
+      "notes": [
+        "Source authors' actual R code uses m=number of unordered clone pairs in I and R denominators.",
+        "I_author=mean(sd_i*sd_j*(1-r_ij))/(m-1), R_author=mean((sd_i-sd_j)^2)*(m-1)/2.",
+        "Pair-mean quantities are sample-size weighting sensitivity, not an assertion of the unique theoretically correct decomposition.",
+        "One ancestral stock (five assay clones) is descriptive, not replicated ancestral populations.",
+        "OD on Biolog plates is not fitness or growth in soil. Average OD can change while relative resource preferences remain similar.",
+        "Endpoint and author exclusions inspected before code re-execution; not a preregistered discovery analysis."
+      ]
+    },
+    "pilot_synthesis": {
+      "study_effects": [
+        {
+          "programme": "Chu2021",
+          "outcome_family": "morphotype_Gini_Simpson_corrected",
+          "co_mean": 0.25038602565323476,
+          "mono_mean": 0.13861952861952864,
+          "co_units": 90,
+          "mono_units": 6,
+          "lnRR": 0.5912708536132525,
+          "variance_delta": 0.03159359228602515,
+          "lnRR_second_order_bias_sensitivity": 0.5777658141886627,
+          "CI95_normal": [
+            0.24288895952862272,
+            0.9396527476978822
+          ],
+          "percent_change": 80.62824779939449
+        },
+        {
+          "programme": "Howells2025_Pf",
+          "outcome_family": "morphotype_Gini_Simpson_corrected",
+          "co_mean": 0.5034920634920634,
+          "mono_mean": 0.4873397351574711,
+          "co_units": 5,
+          "mono_units": 4,
+          "lnRR": 0.03260646136388045,
+          "variance_delta": 0.009370114493535467,
+          "lnRR_second_order_bias_sensitivity": 0.03719469547958607,
+          "CI95_normal": [
+            -0.15712026800856682,
+            0.22233319073632773
+          ],
+          "percent_change": 3.314387719559364
+        },
+        {
+          "programme": "Padfield2020",
+          "outcome_family": "resource_profile_mean_pairwise_Euclidean",
+          "co_mean": 0.4048130557842988,
+          "mono_mean": 0.4798378290340426,
+          "co_units": 6,
+          "mono_units": 6,
+          "lnRR": -0.17002282075187594,
+          "variance_delta": 0.021204668783714756,
+          "lnRR_second_order_bias_sensitivity": -0.17668220849538632,
+          "CI95_normal": [
+            -0.45543455071320493,
+            0.11538890920945308
+          ],
+          "percent_change": -15.635443624937928
+        }
+      ],
+      "morphology_only_targeted_k2": {
+        "k": 2,
+        "tau2_REML": 0.13557109607728718,
+        "mean_REML": 0.29204882881661826,
+        "CI95_normal": [
+          -0.25405257943613396,
+          0.8381502370693705
+        ],
+        "CI95_modified_Hartung_Knapp": [
+          -3.248194205382493,
+          3.8322918630157297
+        ],
+        "mKH_se": 0.27862316936543635,
+        "common_effect_mean_assumption_only": 0.16039639373030318,
+        "common_effect_CI95_normal": [
+          -0.006224093617058474,
+          0.3270168810776648
+        ],
+        "Q_common_effect": 7.619083518171494,
+        "Q_p_descriptive": 0.005775383119447707,
+        "I2_descriptive": 0.8687506184155873,
+        "equal_programme_mean": 0.3119386574885665,
+        "percent_change_REML": 33.91684060513814
+      },
+      "broad_operational_divergence_k3_exploratory": {
+        "k": 3,
+        "tau2_REML": 0.12129817443780806,
+        "mean_REML": 0.13783772988181162,
+        "CI95_normal": [
+          -0.2877372294902877,
+          0.5634126892539109
+        ],
+        "CI95_modified_Hartung_Knapp": [
+          -0.8182358537162903,
+          1.0939113134799134
+        ],
+        "mKH_se": 0.22220561213030382,
+        "common_effect_mean_assumption_only": 0.07640959911747704,
+        "common_effect_CI95_normal": [
+          -0.0674850597795623,
+          0.22030425801451636
+        ],
+        "Q_common_effect": 11.459087218616444,
+        "Q_p_descriptive": 0.0032485595076578,
+        "I2_descriptive": 0.8254660286771535,
+        "equal_programme_mean": 0.151284831408419,
+        "percent_change_REML": 14.778928325915231
+      },
+      "second_order_bias_sensitivity_k3": {
+        "k": 3,
+        "tau2_REML": 0.11700182065860545,
+        "mean_REML": 0.1327390116531789,
+        "CI95_normal": [
+          -0.2862942199582237,
+          0.5517722432645814
+        ],
+        "CI95_modified_Hartung_Knapp": [
+          -0.8093549191716101,
+          1.074832942477968
+        ],
+        "mKH_se": 0.21895653449114075,
+        "common_effect_mean_assumption_only": 0.07505217759882284,
+        "common_effect_CI95_normal": [
+          -0.0688424812982165,
+          0.21894683649586216
+        ],
+        "Q_common_effect": 11.140577522841845,
+        "Q_p_descriptive": 0.003809380271697582,
+        "I2_descriptive": 0.8204760932815788,
+        "equal_programme_mean": 0.14609276705762084,
+        "percent_change_REML": 14.195192329092135
+      },
+      "leave_one_programme_out_broad_sensitivity": {
+        "Chu2021": {
+          "k": 2,
+          "tau2_REML": 0.00524192180875673,
+          "mean_REML": -0.039505702390929424,
+          "CI95_normal": [
+            -0.2296547165005794,
+            0.15064331171872053
+          ],
+          "CI95_modified_Hartung_Knapp": [
+            -1.2721956532373493,
+            1.1931842484554906
+          ],
+          "mKH_se": 0.09701480311716836,
+          "common_effect_mean_assumption_only": -0.029492411290444186,
+          "common_effect_CI95_normal": [
+            -0.18749440719964966,
+            0.12850958461876127
+          ],
+          "Q_common_effect": 1.3428918072265545,
+          "Q_p_descriptive": 0.24652463534505661,
+          "I2_descriptive": 0.2553383715511092,
+          "equal_programme_mean": -0.06870817969399774,
+          "percent_change_REML": -3.8735527530839247
+        },
+        "Howells2025_Pf": {
+          "k": 2,
+          "tau2_REML": 0.26338490296024236,
+          "mean_REML": 0.20380081291393418,
+          "CI95_normal": [
+            -0.5421471219964952,
+            0.9497487478243635
+          ],
+          "CI95_modified_Hartung_Knapp": [
+            -4.631998770503734,
+            5.039600396331603
+          ],
+          "mKH_se": 0.38058568107674967,
+          "common_effect_mean_assumption_only": 0.13572551044272313,
+          "common_effect_CI95_normal": [
+            -0.08505539649612462,
+            0.35650641738157085
+          ],
+          "Q_common_effect": 10.977029297666096,
+          "Q_p_descriptive": 0.0009224818530855274,
+          "I2_descriptive": 0.9089006713125365,
+          "equal_programme_mean": 0.2106240164306883,
+          "percent_change_REML": 22.605391502575394
+        },
+        "Padfield2020": {
+          "k": 2,
+          "tau2_REML": 0.13557109607728718,
+          "mean_REML": 0.29204882881661826,
+          "CI95_normal": [
+            -0.25405257943613396,
+            0.8381502370693705
+          ],
+          "CI95_modified_Hartung_Knapp": [
+            -3.248194205382493,
+            3.8322918630157297
+          ],
+          "mKH_se": 0.27862316936543635,
+          "common_effect_mean_assumption_only": 0.16039639373030318,
+          "common_effect_CI95_normal": [
+            -0.006224093617058474,
+            0.3270168810776648
+          ],
+          "Q_common_effect": 7.619083518171494,
+          "Q_p_descriptive": 0.005775383119447707,
+          "I2_descriptive": 0.8687506184155873,
+          "equal_programme_mean": 0.3119386574885665,
+          "percent_change_REML": 33.91684060513814
+        }
+      },
+      "scope": [
+        "Study-specific relative change in within-population phenotypic divergence, not one identical measurement.",
+        "Same focal strain context; partner exposure, time, and morphological category resolution differ.",
+        "Padfield VP is functional-profile distance, not morphological Simpson and not proof of specialist architecture.",
+        "Morphology-only k=2 is the directly matched outcome family; k=3 is a separately labelled cross-metric sensitivity.",
+        "These three studies were purposively identified after some outcomes were known. Neither systematic search nor population-of-studies inference.",
+        "Sampling variances are first-order delta approximations; small n (4–6 control populations), low k and nonidentical treatments limit both common- and random-effects interpretations.",
+        "No claim of mean ecological effect, meta-regression, causal ancestral trade-off release, or proof of specialization."
+      ]
+    }
+  }
+}
